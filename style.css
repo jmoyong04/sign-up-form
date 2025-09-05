@@ -1,3 +1,9 @@
+@font-face{
+    font-family: "Logo-Font";
+    src: url("Norse-Bold.otf");
+    font-weight: normal;
+    font-size: normal;
+}
 *{
     margin: 0;
     padding: 0;
@@ -9,6 +15,7 @@ body{
     font-family: "Roboto", sans-serif;
     font-weight: 400;
     font-style: normal;
+    font-size: 16px;
 }
 
 .home{
@@ -19,6 +26,18 @@ body{
 }
 .info{
     flex: 1;
-    background-color: blanchedalmond;
-
+}
+.odin-logo{
+    margin-top: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Logo-Font";
+    font-size: 4em;
+    background-color: rgba(0, 0, 0, 0.5);
+    height: 100px;
+    color: white;
+}
+.odin-logo img{
+    max-height: 100%;
 }
