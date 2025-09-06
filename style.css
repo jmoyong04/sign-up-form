@@ -1,5 +1,6 @@
 :root{
 --info-background-color: rgba(249, 251, 251, 0.914);
+--signup-login-buttons: #596D48;
 }
 @font-face{
     font-family: "Logo-Font";
@@ -83,7 +84,22 @@ body{
     color: gray;
 }
 .info-login{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 2rem;
+    padding: 2rem;
     flex: 1;
     background-color: var(--info-background-color);
-
+}
+.info-login button{
+    font-family: inherit;
+    background-color: var(--signup-login-buttons);
+    border-radius: 4px;
+    color: white;
+    padding: 0.5rem;
+    width: 200px;
+}
+.log-in{
+    color: var(--signup-login-buttons);
 }
