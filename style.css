@@ -1,3 +1,6 @@
+:root{
+--info-background-color: rgba(249, 251, 251, 0.914);
+}
 @font-face{
     font-family: "Logo-Font";
     src: url("Norse-Bold.otf");
@@ -13,7 +16,7 @@ body{
     display: flex;
     height: 100vh;
     font-family: "Roboto", sans-serif;
-    font-weight: 400;
+    font-weight: 500;
     font-style: normal;
     font-size: 16px;
 }
@@ -25,10 +28,12 @@ body{
     background-repeat: no-repeat;
 }
 .info{
+    display: flex;
+    flex-direction: column;
     flex: 1;
 }
 .odin-logo{
-    margin-top: 150px;
+    margin-top: 5rem;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -40,4 +45,45 @@ body{
 }
 .odin-logo img{
     max-height: 100%;
+}
+.info-title{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    padding: 2rem;
+    flex: 1;
+    background-color: var(--info-background-color);
+    font-size: 1rem;
+}
+.info-form{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding: 2rem;
+    flex: 0.7;
+    
+}
+.info-form form{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    width: 500px;
+}
+.info-form input{
+    display: block;
+    width: 200px;
+    border: solid #E5E7EB 1px;
+    border-radius: 2px;
+}
+.info-form input:invalid{
+    border-color: red;
+}
+.info-form label{
+    font-size: 0.7rem;
+    color: gray;
+}
+.info-login{
+    flex: 1;
+    background-color: var(--info-background-color);
+
 }
